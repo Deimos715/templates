@@ -23,713 +23,593 @@
 	<!-- favicon -->
 	<link rel="icon" sizes="16x16" href="#">
 	<!-- Title -->
-	<title>Start template</title>
+	<title>
+		Start template
+	</title>
 	<!-- Style -->
-	<link rel="stylesheet" href="css/style-bf09ede1f9.min.css">
+	<link rel="stylesheet" href="css/style-c8b7900d56.min.css">
 </head>
 <body>
 	<div class="wrapper">
 		<header class="header-section">
-		    <div class="container header-section__container">
-		        <a class="header-section__logo" href="/" aria-label="Астейс">
-		            <img src="images/logo_light.svg" alt="Астейс">
-		        </a>
-		        <div class="header-section__actions">
-		            <nav class="header-section__nav nav-menu" aria-label="Основная навигация">
-		                <ul class="nav-menu__list">
-		                    <li class="nav-menu__list-item nav-menu__list-item_active">
-		                        <a class="nav-menu__link" href="#services">Услуги</a>
-		                    </li>
-		                    <li class="nav-menu__list-item">
-		                        <a class="nav-menu__link" href="#projects">Проекты</a>
-		                    </li>
-		                    <li class="nav-menu__list-item">
-		                        <a class="nav-menu__link" href="#process">Подход</a>
-		                    </li>
-		                    <li class="nav-menu__list-item">
-		                        <a class="nav-menu__link" href="#why_us">Почему мы</a>
-		                    </li>
-		                    <li class="nav-menu__list-item">
-		                        <a class="nav-menu__link" href="#contacts">Контакты</a>
-		                    </li>
-		                    <li class="nav-menu__list-item">
-		                        <a class="nav-menu__link" href="#blog">Блог</a>
-		                    </li>
-		                </ul>
-		            </nav>
-		            <a class="header-section__button button-primary" href="#contacts">Обсудить проект</a>
-		            <button class="header-section__burger" type="button" aria-label="Открыть меню" aria-expanded="false">
-		                <span></span>
-		                <span></span>
-		                <span></span>
-		            </button>
-		        </div>
-		    </div>
+			<div class="container header-section__container">
+				<a class="header-section__logo" href="/" aria-label="Астейс">
+					<img src="images/logo_light.svg" alt="Астейс">
+				</a>
+				<div class="header-section__actions">
+					<nav class="header-section__nav nav-menu" aria-label="Основная навигация">
+						<ul class="nav-menu__list">
+							<li class="nav-menu__list-item nav-menu__list-item_active">
+								<a class="nav-menu__link" href="/#services">
+									Услуги
+								</a>
+							</li>
+							<li class="nav-menu__list-item">
+								<a class="nav-menu__link" href="/#process">
+									Подход
+								</a>
+							</li>
+							<li class="nav-menu__list-item">
+								<a class="nav-menu__link" href="/#projects">
+									Проекты
+								</a>
+							</li>
+							<li class="nav-menu__list-item">
+								<a class="nav-menu__link" href="/#contacts">
+									Контакты
+								</a>
+							</li>
+							<li class="nav-menu__list-item">
+								<a class="nav-menu__link" href="about.html">
+									О нас
+								</a>
+							</li>
+							<li class="nav-menu__list-item">
+								<a class="nav-menu__link" href="blog.html">
+									Блог
+								</a>
+							</li>
+						</ul>
+					</nav>
+					<button class="header-section__button button-primary" type="button" data-modal-open="contact-modal" aria-haspopup="dialog">
+						Обсудить проект
+					</button>
+					<button class="header-section__burger" type="button" aria-label="Открыть меню" aria-expanded="false">
+						<span></span>
+						<span></span>
+						<span></span>
+					</button>
+				</div>
+			</div>
 		</header>
-		<main>
+		<main id="main-content">
 			<section class="hero-section" aria-labelledby="hero-title">
 				<div class="container hero-section__container">
-					<div class="hero-section__content">
-						<p class="hero-section__eyebrow">Сложные веб-продукты для бизнеса</p>
-						<h1 class="hero-section__title" id="hero-title">Проектируем сложные цифровые продукты</h1>
-						<p class="hero-section__lead">Создаём веб-сервисы, корпоративные сайты и личные кабинеты<br class="hero-section__lead-break"> с продуманной архитектурой и устойчивым развитием.</p>
-						<a class="hero-section__button button-primary" href="#contacts">
-							Описать задачу
-						</a>
-						<div class="hero-section__directions hero-directions">
-							<p class="hero-directions__label">Направления</p>
-							<ul class="hero-directions__list">
-								<li class="hero-directions__item">Лендинги</li>
-								<li class="hero-directions__item">Корпоративные сайты</li>
-								<li class="hero-directions__item">Интернет-порталы</li>
-								<li class="hero-directions__item">Веб-сервисы</li>
-								<li class="hero-directions__item">Личные кабинеты</li>
-							</ul>
-						</div>
-					</div>
+					<h1 class="hero-section__title title-h1" id="hero-title">
+						Проектируем<br>
+						сложные
+						<span class="hero-section__title-accent">
+							цифровые<br>
+							продукты
+						</span>
+					</h1>
+					<p class="hero-section__text text">
+						Веб-сайты, веб-сервисы, личные кабинеты и интеграции с продуманной архитектурой и сопровождением.
+					</p>
+					<button class="hero-section__button button-primary" type="button" data-modal-open="contact-modal" aria-haspopup="dialog">
+						Обсудить проект
+					</button>
 				</div>
 			</section>
 			<section class="services-section" id="services" aria-labelledby="services-title">
 				<div class="container services-section__container">
-					<div class="services-section__header">
-						<div class="services-section__intro">
-							<p class="services-section__eyebrow section-eyebrow">Направления разработки</p>
-							<h2 class="services-section__title section-title" id="services-title">
-								Чем мы занимаемся
-							</h2>
-							<p class="services-section__lead section-lead">
-								Собираем сайты, сервисы и интерфейсы в единую систему: от первого экрана до устойчивого развития продукта.
-							</p>
-						</div>
-						<div class="services-section__system system-line system-line_services">
-							<p class="system-line__label">Система услуг</p>
-							<div class="system-line__track">
-								<span class="system-line__path" aria-hidden="true"></span>
-								<ol class="system-line__list">
-									<li class="system-line__item">
-										<span class="system-line__number">01</span>
-										<span class="system-line__title">Сайты</span>
-									</li>
-									<li class="system-line__item">
-										<span class="system-line__number">02</span>
-										<span class="system-line__title">Сервисы</span>
-									</li>
-									<li class="system-line__item">
-										<span class="system-line__number">03</span>
-										<span class="system-line__title">Интеграции</span>
-									</li>
-								</ol>
-							</div>
-						</div>
+					<div class="services-section__intro">
+						<p class="services-section__eyebrow eyebrow">
+							Услуги
+						</p>
+						<h2 class="services-section__title title-h2" id="services-title">
+							Чем мы
+							<span class="services-section__title-accent title-h2__accent">
+								занимаемся
+							</span>
+						</h2>
+						<p class="services-section__text text">
+							Собираем сайты, сервисы и интерфейсы в единую систему: от первого экрана до устойчивого развития продукта.
+						</p>
 					</div>
-					<div class="services-section__grid">
-						<a class="services-section__card service-card service-card_wide" href="web-development.html">
-							<div class="service-card__content">
-								<span class="service-card__number">01</span>
-								<h3 class="service-card__title">
+					<ul class="services-section__list">
+						<li class="services-section__item services-section__item_web">
+							<a class="services-section__link service-link service-link_accent" href="web-development.html">
+								<span class="service-link__label">
 									Разработка сайтов
-								</h3>
-								<p class="service-card__description">
-									Лендинги, корпоративные сайты и порталы с продуманной структурой, скоростью и дальнейшим масштабированием.
-								</p>
-							</div>
-							<div class="service-card__formats">
-								<p class="service-card__formats-label">Форматы сайтов</p>
-								<ul class="service-card__formats-list">
-									<li class="service-card__formats-item">Лендинги</li>
-									<li class="service-card__formats-item">Интернет-магазины</li>
-									<li class="service-card__formats-item">Сайты-портфолио</li>
-									<li class="service-card__formats-item">Корпоративные / визитки</li>
-								</ul>
-							</div>
-						</a>
-						<a class="services-section__card service-card" href="#">
-							<div class="service-card__content">
-								<span class="service-card__number">02</span>
-								<h3 class="service-card__title">Веб-сервисы</h3>
-								<p class="service-card__description">
-									Внутренние системы и SaaS-сервисы для автоматизации процессов,
-									работы команд и взаимодействия с клиентами.
-								</p>
-							</div>
-						</a>
-						<a class="services-section__card service-card" href="#">
-							<div class="service-card__content">
-								<span class="service-card__number">03</span>
-								<h3 class="service-card__title">Личные кабинеты</h3>
-								<p class="service-card__description">
-									Заявки и документы, статусы, уведомления, роли для клиентов
-									и сотрудников, безопасный доступ к рабочим данным.
-								</p>
-							</div>
-						</a>
-						<a class="services-section__card service-card" href="#">
-							<div class="service-card__content">
-								<span class="service-card__number">04</span>
-								<h3 class="service-card__title">UI/UX-дизайн</h3>
-								<p class="service-card__description">
-									Интерфейсы продуктов, понятные сценарии, дизайн-системы
-									и адаптивные прототипы.
-								</p>
-							</div>
-						</a>
-						<a class="services-section__card service-card" href="#">
-							<div class="service-card__content">
-								<span class="service-card__number">05</span>
-								<h3 class="service-card__title">Техническая поддержка</h3>
-								<p class="service-card__description">
-									Развитие, доработка и сопровождение существующих проектов.
-								</p>
-							</div>
-						</a>
-						<a class="services-section__card service-card service-card_wide" href="#">
-							<div class="service-card__content">
-								<span class="service-card__number">06</span>
-								<h3 class="service-card__title">Разработка ботов</h3>
-								<p class="service-card__description">
-									Боты для Telegram и MAX: заявки, уведомления, автоматизация
-									процессов и интеграции с сервисами.
-								</p>
-							</div>
-							<div class="service-card__platforms">
-								<p class="service-card__platforms-label">Платформы</p>
-								<ul class="service-card__platforms-list">
-									<li class="service-card__platforms-item">Telegram</li>
-									<li class="service-card__platforms-item">MAX</li>
-									<li class="service-card__platforms-item">Интеграции / API</li>
-								</ul>
-							</div>
-						</a>
-					</div>
+								</span>
+								<span class="service-link__icon" aria-hidden="true">
+									↗
+								</span>
+							</a>
+						</li>
+						<li class="services-section__item services-section__item_services">
+							<a class="services-section__link service-link" href="web-services.html">
+								<span class="service-link__label">
+									Веб-сервисы
+								</span>
+								<span class="service-link__icon" aria-hidden="true">
+									↗
+								</span>
+							</a>
+						</li>
+						<li class="services-section__item services-section__item_accounts">
+						<a class="services-section__link service-link" href="personal-accounts.html">
+								<span class="service-link__label">
+									Личные кабинеты
+								</span>
+								<span class="service-link__icon" aria-hidden="true">
+									↗
+								</span>
+							</a>
+						</li>
+						<li class="services-section__item services-section__item_design">
+						<a class="services-section__link service-link" href="ui-ux.html">
+								<span class="service-link__label">
+									UI/UX-дизайн
+								</span>
+								<span class="service-link__icon" aria-hidden="true">
+									↗
+								</span>
+							</a>
+						</li>
+						<li class="services-section__item services-section__item_support">
+							<a class="services-section__link service-link" href="support.html">
+								<span class="service-link__label">
+									Техническая поддержка
+								</span>
+								<span class="service-link__icon" aria-hidden="true">
+									↗
+								</span>
+							</a>
+						</li>
+						<li class="services-section__item services-section__item_bots">
+							<a class="services-section__link service-link service-link_accent" href="bots.html">
+								<span class="service-link__label">
+									Разработка ботов
+								</span>
+								<span class="service-link__icon" aria-hidden="true">
+									↗
+								</span>
+							</a>
+						</li>
+						<li class="services-section__item services-section__item_integrations">
+							<a class="services-section__link service-link" href="integrations.html">
+								<span class="service-link__label">
+									Интеграции
+								</span>
+								<span class="service-link__icon" aria-hidden="true">
+									↗
+								</span>
+							</a>
+						</li>
+					</ul>
+				</div>
+			</section>
+			<section class="approach-section" id="process" aria-labelledby="approach-title">
+				<div class="container approach-section__container">
+					<p class="approach-section__eyebrow eyebrow">
+						Подход
+					</p>
+					<h2 class="approach-section__title title-h2 title-h2_large" id="approach-title">
+						<span class="approach-section__line approach-section__line_project">
+							ПРОЕКТИРУЕМ
+						</span>
+						<span class="approach-section__line approach-section__line_develop">
+							И РАЗВИВАЕМ
+						</span>
+						<span class="approach-section__line approach-section__line_product">
+							цифровые продукты
+						</span>
+					</h2>
+					<p class="approach-section__text text text_large">
+						которые решают реальные задачи бизнеса и остаются удобными для дальнейшего развития.
+					</p>
 				</div>
 			</section>
 			<section class="projects-section" id="projects" aria-labelledby="projects-title">
 				<div class="container projects-section__container">
 					<div class="projects-section__header">
 						<div class="projects-section__intro">
-							<p class="projects-section__eyebrow section-eyebrow">
-								Портфолио / Кейсы
-							</p>
-							<h2 class="projects-section__title section-title" id="projects-title">
+							<p class="projects-section__eyebrow eyebrow">
 								Избранные проекты
+							</p>
+							<h2 class="projects-section__title title-h2 title-h2_small" id="projects-title">
+								Реальные продукты для реальных задач
 							</h2>
-							<p class="projects-section__lead section-lead">
-								Цифровые продукты, веб-сервисы и платформы с продуманной архитектурой,
-								понятными интерфейсами и потенциалом развития.
+							<p class="projects-section__text text">
+								Сайты, веб-сервисы и платформы с продуманной архитектурой и измеримым результатом.
 							</p>
 						</div>
-						<div class="projects-section__actions">
-							<a class="button-secondary" href="#">
-								<span>Все проекты</span>
-								<span aria-hidden="true">→</span>
+						<a class="projects-section__all-link button-secondary" href="projects.html">
+							Все проекты
+							<span class="button-secondary__icon" aria-hidden="true">
+								→
+							</span>
+						</a>
+					</div>
+					<ul class="projects-section__list">
+						<li class="projects-section__item projects-section__item_full-row projects-section__item_left project-card project-card_wide">
+							<a class="project-card__link" href="museum-katskarey.html">
+								<div class="project-card__visual">
+									<img class="project-card__image" src="images/museum_cover.webp" alt="Кейс сайта Этнографического музея кацкарей" width="1672" height="941" loading="lazy" decoding="async">
+								</div>
+								<div class="project-card__meta">
+									<p class="project-card__category">
+										Культура / музей / государственный сайт
+									</p>
+									<h3 class="project-card__title">
+										Этнографический музей кацкарей
+									</h3>
+									<p class="project-card__stack">
+										Django / Python / адаптив
+									</p>
+									<span class="project-card__arrow" aria-hidden="true">
+										→
+									</span>
+								</div>
 							</a>
-						</div>
-					</div>
-					<div class="projects-section__grid">
-						<article class="projects-section__card project-card">
-							<div class="project-card__content">
-								<p class="project-card__category">
-									Культура / Музей / Государственный сайт
-								</p>
-								<h3 class="project-card__title">
-									Этнографический музей кацкарей
-								</h3>
-								<p class="project-card__description">
-									Новый официальный сайт музея: восстановленные материалы,
-									понятная структура, разделы для посетителей и самостоятельное
-									управление контентом командой музея.
-								</p>
-								<div class="project-card__footer">
-									<ul class="project-card__technologies">
-										<li class="project-card__technology">Django</li>
-										<li class="project-card__technology">Python</li>
-										<li class="project-card__technology">Адаптив</li>
-									</ul>
-									<a class="project-card__link" href="#">
-										<span>Подробнее</span>
-										<span class="project-card__arrow" aria-hidden="true">→</span>
-									</a>
+						</li>
+						<li class="projects-section__item projects-section__item_left project-card project-card_medium">
+							<a class="project-card__link" href="coophub.html">
+								<div class="project-card__visual">
+									<img class="project-card__image" src="images/coophub_cover.webp" alt="Кейс международной кооперативной платформы COOPHUB" width="1672" height="941" loading="lazy" decoding="async">
 								</div>
-							</div>
-							<div class="project-card__visual">
-								<img
-									class="project-card__cover-image"
-									src="images/project-katskari-cover.webp"
-									loading="lazy"
-									decoding="async"
-									alt="Презентация сайта этнографического музея кацкарей"
-								>
-							</div>
-						</article>
-						<article class="projects-section__card project-card">
-							<div class="project-card__content">
-								<p class="project-card__category">HRTech / Education</p>
-								<h3 class="project-card__title">
-									Карьерный портал РУК
-								</h3>
-								<p class="project-card__description">
-									Платформа соединяет студентов и работодателей:
-									вакансии, отклики и два личных кабинета.
-								</p>
-								<div class="project-card__footer">
-									<ul class="project-card__technologies">
-										<li class="project-card__technology">Django</li>
-										<li class="project-card__technology">Python</li>
-										<li class="project-card__technology">Адаптив</li>
-									</ul>
-									<a class="project-card__link" href="#">
-										<span>Подробнее</span>
-										<span class="project-card__arrow" aria-hidden="true">→</span>
-									</a>
+								<div class="project-card__meta">
+									<p class="project-card__category">
+										Международная кооперация / платформа
+									</p>
+									<h3 class="project-card__title">
+										Международная кооперативная платформа
+									</h3>
+									<p class="project-card__stack">
+										Django / Python / REST API
+									</p>
+									<span class="project-card__arrow" aria-hidden="true">
+										→
+									</span>
 								</div>
-							</div>
-							<div class="project-card__visual">
-								<img
-									class="project-card__cover-image"
-									src="images/project-job-ruc-cover.webp"
-									loading="lazy"
-									decoding="async"
-									alt="Презентация карьерного портала РУК"
-								>
-							</div>
-						</article>
-						<article class="projects-section__card project-card">
-							<div class="project-card__content">
-								<p class="project-card__category">EdTech / Education</p>
-								<h3 class="project-card__title">
-									Онлайн-курсы РУК
-								</h3>
-								<p class="project-card__description">
-									Образовательная платформа: каталог курсов,
-									обучение и управление учебным контентом.
-								</p>
-								<div class="project-card__footer">
-									<ul class="project-card__technologies">
-										<li class="project-card__technology">Django</li>
-										<li class="project-card__technology">Python</li>
-										<li class="project-card__technology">Адаптив</li>
-									</ul>
-									<a class="project-card__link" href="#">
-										<span>Подробнее</span>
-										<span class="project-card__arrow" aria-hidden="true">→</span>
-									</a>
+							</a>
+						</li>
+						<li class="projects-section__item projects-section__item_right project-card project-card_small projects-section__item_narrow">
+							<a class="project-card__link" href="career-portal.html">
+								<div class="project-card__visual">
+									<img class="project-card__image" src="images/job_cover.webp" alt="Кейс карьерного портала РУК" width="1672" height="941" loading="lazy" decoding="async">
 								</div>
-							</div>
-							<div class="project-card__visual">
-								<img
-									class="project-card__cover-image"
-									src="images/project-start-ruc-cover.webp"
-									loading="lazy"
-									decoding="async"
-									alt="Презентация платформы онлайн-курсов РУК"
-								>
-							</div>
-						</article>
-						<article class="projects-section__card project-card">
-							<div class="project-card__content">
-								<p class="project-card__category">GovTech / Automation</p>
-								<h3 class="project-card__title">
-									Мониторинг КБК в MAX
-								</h3>
-								<p class="project-card__description">
-									Агрегатор документов и MAX-бот для отслеживания изменений
-									бюджетной классификации.
-								</p>
-								<div class="project-card__footer">
-									<ul class="project-card__technologies">
-										<li class="project-card__technology">FastAPI</li>
-										<li class="project-card__technology">Python</li>
-										<li class="project-card__technology">MAX API</li>
-									</ul>
-									<a class="project-card__link" href="#">
-										<span>Подробнее</span>
-										<span class="project-card__arrow" aria-hidden="true">→</span>
-									</a>
+								<div class="project-card__meta">
+									<p class="project-card__category">
+										Карьера / платформа
+									</p>
+									<h3 class="project-card__title">
+										Карьерный портал РУК
+									</h3>
+									<p class="project-card__stack">
+										Django / Python / REST API
+									</p>
+									<span class="project-card__arrow" aria-hidden="true">
+										→
+									</span>
 								</div>
-							</div>
-							<div class="project-card__visual">
-								<img
-									class="project-card__cover-image"
-									src="images/project-kbk-max-cover.webp"
-									loading="lazy"
-									decoding="async"
-									alt="Презентация мониторинга КБК и бота в MAX"
-								>
-							</div>
-						</article>
-					</div>
+							</a>
+						</li>
+						<li class="projects-section__item projects-section__item_left project-card project-card_small projects-section__item_narrow">
+							<a class="project-card__link" href="online-courses.html">
+								<div class="project-card__visual">
+									<img class="project-card__image" src="images/lms_cover.webp" alt="Кейс платформы онлайн-курсов РУК" loading="lazy" decoding="async">
+								</div>
+								<div class="project-card__meta">
+									<p class="project-card__category">
+										Образование / платформа
+									</p>
+									<h3 class="project-card__title">
+										Онлайн-курсы РУК
+									</h3>
+									<p class="project-card__stack">
+										Django / Python / REST API
+									</p>
+									<span class="project-card__arrow" aria-hidden="true">
+										→
+									</span>
+								</div>
+							</a>
+						</li>
+					</ul>
 				</div>
 			</section>
-			<section class="approach-section" id="approach" aria-labelledby="approach-title">
-				<div class="container approach-section__container">
-					<div class="approach-section__header">
-						<div class="approach-section__intro">
-							<p class="approach-section__eyebrow section-eyebrow">
-								Подход к разработке
-							</p>
-							<h2 class="approach-section__title section-title" id="approach-title">
-								От задачи до работающего продукта
-							</h2>
-							<p class="approach-section__lead section-lead">
-								Разбираемся в задаче, проектируем решение, разрабатываем и сопровождаем продукт после запуска.
-							</p>
-						</div>
-						<div class="approach-section__aside">
-							<p class="approach-section__meta">
-								Системный процесс / 6 этапов
-							</p>
-						</div>
-					</div>
-					<div class="approach-section__system system-line system-line_approach">
-						<p class="system-line__label">
-							Процесс / от погружения до развития
+			<section class="contact-section" id="contacts" aria-labelledby="contact-title">
+				<div class="container contact-section__container">
+					<div class="contact-section__intro">
+						<p class="contact-section__eyebrow eyebrow">
+							Обсудить проект
 						</p>
-						<div class="system-line__track">
-							<span class="system-line__path" aria-hidden="true"></span>
-							<ol class="system-line__list">
-								<li class="system-line__item">
-									<span class="system-line__number">01</span>
-									<h3 class="system-line__title">
-										Погружение
-									</h3>
-									<p class="system-line__description">
-										Изучаем задачу, аудиторию и ограничения.
-									</p>
-								</li>
-								<li class="system-line__item">
-									<span class="system-line__number">02</span>
-									<h3 class="system-line__title">
-										Проектирование
-									</h3>
-									<p class="system-line__description">
-										Формируем структуру, сценарии и архитектуру.
-									</p>
-								</li>
-								<li class="system-line__item">
-									<span class="system-line__number">03</span>
-									<h3 class="system-line__title">
-										Дизайн
-									</h3>
-									<p class="system-line__description">
-										Создаём интерфейс и визуальную систему продукта.
-									</p>
-								</li>
-								<li class="system-line__item">
-									<span class="system-line__number">04</span>
-									<h3 class="system-line__title">
-										Разработка
-									</h3>
-									<p class="system-line__description">
-										Собираем frontend, backend и интеграции.
-									</p>
-								</li>
-								<li class="system-line__item">
-									<span class="system-line__number">05</span>
-									<h3 class="system-line__title">
-										Запуск
-									</h3>
-									<p class="system-line__description">
-										Тестируем, переносим данные и выпускаем продукт.
-									</p>
-								</li>
-								<li class="system-line__item">
-									<span class="system-line__number">06</span>
-									<h3 class="system-line__title">
-										Развитие
-									</h3>
-									<p class="system-line__description">
-										Поддерживаем и развиваем продукт после запуска.
-									</p>
-								</li>
-							</ol>
-						</div>
-					</div>
-					<p class="approach-section__note">
-						Каждый этап фиксирует результат и следующий шаг — без потери
-						контекста между дизайном, разработкой и запуском.
-					</p>
-				</div>
-			</section>
-			<section class="why-section" id="why" aria-labelledby="why-title">
-				<div class="container why-section__container">
-					<div class="why-section__header">
-						<p class="why-section__eyebrow section-eyebrow">
-							Почему Астейс
-						</p>
-						<h2 class="why-section__title section-title" id="why-title">
-							Не просто разрабатываем – отвечаем за систему
-						</h2>
-						<p class="why-section__lead section-lead">
-							Соединяем продуктовую логику, дизайн и инженерную реализацию в одном процессе.
-						</p>
-					</div>
-					<ol class="why-section__principles principles-list">
-						<li class="principles-list__item">
-							<span class="principles-list__number" aria-hidden="true">
-								01
-							</span>
-							<div class="principles-list__content">
-								<h3 class="principles-list__title">
-									Погружаемся в задачу
-								</h3>
-								<p class="principles-list__description">
-									Не начинаем разработку, пока не понимаем продукт и его пользователей.
-								</p>
-							</div>
-						</li>
-						<li class="principles-list__item">
-							<span class="principles-list__number" aria-hidden="true">
-								02
-							</span>
-							<div class="principles-list__content">
-								<h3 class="principles-list__title">
-									Проектируем перед разработкой
-								</h3>
-								<p class="principles-list__description">
-									Продумываем архитектуру, сценарии и развитие системы.
-								</p>
-							</div>
-						</li>
-						<li class="principles-list__item">
-							<span class="principles-list__number" aria-hidden="true">
-								03
-							</span>
-							<div class="principles-list__content">
-								<h3 class="principles-list__title">
-									Берём техническую часть на себя
-								</h3>
-								<p class="principles-list__description">
-									От интерфейса и backend до API, интеграций и развёртывания.
-								</p>
-							</div>
-						</li>
-						<li class="principles-list__item">
-							<span class="principles-list__number" aria-hidden="true">
-								04
-							</span>
-							<div class="principles-list__content">
-								<h3 class="principles-list__title">
-									Остаёмся после запуска
-								</h3>
-								<p class="principles-list__description">
-									Поддерживаем, развиваем и масштабируем созданные решения.
-								</p>
-							</div>
-						</li>
-					</ol>
-				</div>
-			</section>
-			<section class="cta-section" id="contacts" aria-labelledby="contacts-title">
-				<div class="container cta-section__container">
-					<div class="cta-section__content">
-						<div class="cta-section__header">
-							<p class="cta-section__eyebrow section-eyebrow">
-								Контакты / Обсудить проект
-							</p>
-							<h2 class="cta-section__title section-title section-title_large" id="contacts-title">
-								Есть задача?<br>
+						<h2 class="contact-section__title title-h2" id="contact-title">
+							Есть задача?
+							<span class="contact-section__title-accent title-h2__accent">
 								Давайте обсудим.
-							</h2>
-						</div>
-						<div class="cta-section__intro">
-							<h3 class="cta-section__subtitle section-subtitle">
-								Расскажите о проекте
-							</h3>
-							<p class="cta-section__lead section-lead">
-								Опишите задачу в нескольких словах. Мы свяжемся с вами,
-								уточним детали и предложим подход к реализации.
-							</p>
-						</div>
-						<ul class="cta-section__directions section-directions" aria-label="Направления проектов">
-							<li class="section-directions__item">Сайты</li>
-							<li class="section-directions__item">Веб-сервисы</li>
-							<li class="section-directions__item">Личные кабинеты</li>
-							<li class="section-directions__item">Боты</li>
-							<li class="section-directions__item">Другое</li>
-						</ul>
-						<address class="cta-section__contacts contacts">
-						    <p class="contacts__title">
-						        Связаться напрямую
-						    </p>
-						    <ul class="contacts__list">
-						        <li class="contacts__item">
-						            <span class="contacts__label">Телефон</span>
-						            <a class="contacts__link" href="tel:+79806521474">
-						                +7 (980)-652-14-74
-						            </a>
-						        </li>
-						        <li class="contacts__item">
-						            <span class="contacts__label">E-mail</span>
-						            <a class="contacts__link" href="mailto:info@asteys.ru">
-						                info@asteys.ru
-						            </a>
-						        </li>
-						        <li class="contacts__item">
-						            <span class="contacts__label">Telegram</span>
-						            <a class="contacts__link" href="https://t.me/asteys_studio"
-						                target="_blank" rel="noopener noreferrer">
-						                @asteys_studio
-						            </a>
-						        </li>
-						        <li class="contacts__item">
-						            <span class="contacts__label">VK</span>
-						            <a class="contacts__link" href="https://vk.com/asteys_studio"
-						                target="_blank" rel="noopener noreferrer">
-						                vk.com/asteys_studio
-						            </a>
-						        </li>
-						    </ul>
-						</address>
+							</span>
+						</h2>
+						<p class="contact-section__text text">
+							Расскажите о задаче в нескольких словах. Мы свяжемся с вами, уточним детали и предложим понятный следующий шаг.
+						</p>
 					</div>
-					<form class="cta-section__form contact-form" method="post">
-					    <div class="contact-form__row">
-					        <div class="contact-form__field">
-					            <label class="contact-form__label" for="contact-name">Имя</label>
-					            <input class="contact-form__input" id="contact-name" name="name"
-					                type="text" placeholder="Ваше имя" autocomplete="name" aria-describedby="contact-name-error" required>
-					            <span class="contact-form__error" id="contact-name-error" role="alert" hidden>
-					                Обязательное поле.
-					            </span>
-					        </div>
-					        <div class="contact-form__field">
-					            <label class="contact-form__label" for="contact-phone">Телефон</label>
-					            <input class="contact-form__input" id="contact-phone" name="phone"
-					                type="tel" placeholder="Введите номер телефона"
-					                autocomplete="tel" aria-describedby="contact-phone-error" required>
-					            <span class="contact-form__error" id="contact-phone-error" role="alert" hidden>
-					                Обязательное поле.
-					            </span>
-					        </div>
-					    </div>
-					    <div class="contact-form__field">
-					        <label class="contact-form__label" for="contact-subject">
-					            Тема сообщения
-					        </label>
-					        <input class="contact-form__input" id="contact-subject" name="subject"
-					            type="text" placeholder="Тема сообщения" aria-describedby="contact-subject-error" required>
-					        <span class="contact-form__error" id="contact-subject-error" role="alert" hidden>
-					            Обязательное поле.
-					        </span>
-					    </div>
-					    <div class="contact-form__field">
-					        <label class="contact-form__label" for="contact-message">
-					            Сообщение
-					        </label>
-					        <textarea class="contact-form__textarea" id="contact-message"
-					            name="message" rows="5" placeholder="Сообщение" aria-describedby="contact-message-error" required></textarea>
-					        <span class="contact-form__error" id="contact-message-error" role="alert" hidden>
-					            Обязательное поле.
-					        </span>
-					    </div>
-					    <label class="contact-form__consent">
-					        <input class="contact-form__checkbox" name="privacy"
-					            type="checkbox" value="accepted" required>
-					        <span class="contact-form__consent-text">
-					            Я соглашаюсь с
-					            <a class="contact-form__policy-link" href="#">
-					                Политикой конфиденциальности
-					            </a>
-					            и даю
-					            <a class="contact-form__policy-link" href="#">
-					                согласие на обработку персональных данных
-					            </a>
-					        </span>
-					    </label>
-					    <label class="contact-form__antibot">
-					        <input class="contact-form__antibot-checkbox" name="anti_bot"
-					            type="checkbox" value="checked" checked>
-					        <span class="contact-form__antibot-text">
-					            Если вы человек, снимите флаг-галку
-					        </span>
-					    </label>
-					    <button class="contact-form__submit button-primary" type="submit">
-					        Отправить
-					    </button>
-					</form>
+					<div class="contact-section__panel contact-panel">
+						<p class="contact-panel__eyebrow eyebrow">
+							Контакты
+						</p>
+						<button class="contact-panel__button button-primary" type="button" data-modal-open="contact-modal" aria-haspopup="dialog">
+							Обсудить проект
+							<span class="contact-panel__button-icon" aria-hidden="true">
+								↗
+							</span>
+						</button>
+						<p class="contact-panel__helper">
+							Или свяжитесь с нами напрямую
+						</p>
+						<ul class="contact-panel__list">
+							<li class="contact-panel__item">
+								<a class="contact-panel__link" href="tel:+79806521474">
+									<span class="contact-panel__icon" aria-hidden="true">
+										<i class="fa-solid fa-phone"></i>
+									</span>
+									<span class="contact-panel__label">
+										Телефон
+									</span>
+									<span class="contact-panel__value">
+										+7 (980)-652-14-74
+									</span>
+								</a>
+							</li>
+							<li class="contact-panel__item">
+								<a class="contact-panel__link" href="mailto:info@asteys.ru">
+									<span class="contact-panel__icon" aria-hidden="true">
+										<i class="fa-solid fa-envelope"></i>
+									</span>
+									<span class="contact-panel__label">
+										E-mail
+									</span>
+									<span class="contact-panel__value">
+										info@asteys.ru
+									</span>
+								</a>
+							</li>
+							<li class="contact-panel__item">
+								<a class="contact-panel__link" href="https://t.me/asteys_studio">
+									<span class="contact-panel__icon" aria-hidden="true">
+										<i class="fa-brands fa-telegram"></i>
+									</span>
+									<span class="contact-panel__label">
+										Telegram
+									</span>
+									<span class="contact-panel__value">
+										@asteys_studio
+									</span>
+								</a>
+							</li>
+							<li class="contact-panel__item">
+								<a class="contact-panel__link" href="https://vk.com/asteys_studio">
+									<span class="contact-panel__icon" aria-hidden="true">
+										<i class="fa-brands fa-vk"></i>
+									</span>
+									<span class="contact-panel__label">
+										VK
+									</span>
+									<span class="contact-panel__value">
+										vk.com/asteys_studio
+									</span>
+								</a>
+							</li>
+						</ul>
+					</div>
 				</div>
 			</section>
 		</main>
-		<footer class="footer">
-		    <div class="container footer__container">
-		        <div class="footer__main">
-		            <div class="footer__brand">
-		                <a class="footer__logo" href="/" aria-label="Астейс">
-		                    <img src="images/logo_light.svg" alt="Астейс">
-		                </a>
-		                <p class="footer__description">
-		                    Проектируем и разрабатываем цифровые продукты для бизнеса.
-		                </p>
-		            </div>
-		            <nav class="footer__navigation" aria-labelledby="footer-navigation-title">
-		                <p class="footer__label" id="footer-navigation-title">
-		                    Навигация
-		                </p>
-		                <ul class="footer__nav-list">
-		                    <li class="footer__nav-item">
-		                        <a class="footer__nav-link" href="#services">Услуги</a>
-		                    </li>
-		                    <li class="footer__nav-item">
-		                        <a class="footer__nav-link" href="#projects">Проекты</a>
-		                    </li>
-		                    <li class="footer__nav-item">
-		                        <a class="footer__nav-link" href="#process">Подход</a>
-		                    </li>
-		                    <li class="footer__nav-item">
-		                        <a class="footer__nav-link" href="#why_us">Почему мы</a>
-		                    </li>
-		                    <li class="footer__nav-item">
-		                        <a class="footer__nav-link" href="#contacts">Контакты</a>
-		                    </li>
-		                    <li class="footer__nav-item">
-		                        <a class="footer__nav-link" href="#blog">Блог</a>
-		                    </li>
-		                </ul>
-		            </nav>
-		            <address class="footer__contacts" aria-labelledby="footer-contacts-title">
-		                <p class="footer__label" id="footer-contacts-title">
-		                    Связаться
-		                </p>
-		                <ul class="footer__contact-list">
-		                    <li class="footer__contact-item">
-		                        <a class="footer__contact-link" href="mailto:info@asteys.ru">
-		                            info@asteys.ru
-		                        </a>
-		                    </li>
-		                    <li class="footer__contact-item">
-		                        <a class="footer__contact-link" href="tel:+79806521474">
-		                            +7 (980)-652-14-74
-		                        </a>
-		                    </li>
-		                    <li class="footer__contact-item footer__contact-item_socials">
-		                        <a class="footer__social-link" href="https://vk.com/asteys_studio"
-		                            target="_blank" rel="noopener noreferrer">
-		                            VK
-		                        </a>
-		                        <span aria-hidden="true">·</span>
-		                        <a class="footer__social-link" href="https://t.me/asteys_studio"
-		                            target="_blank" rel="noopener noreferrer">
-		                            Telegram
-		                        </a>
-		                    </li>
-		                </ul>
-		            </address>
-		        </div>
-		        <div class="footer__legal">
-		        <p class="footer__copyright">
-		            © 2024–2026 Астейс — веб-студия цифровых решений
-		        </p>
-		        <nav class="footer__legal-links" aria-label="Юридическая информация">
-		            <a class="footer__legal-link" href="#">
-		                Политика конфиденциальности
-		            </a>
-		            <a class="footer__legal-link" href="#">
-		                Согласие на обработку персональных данных
-		            </a>
-		        </nav>
-		    </div>
-		    </div>
+		<footer class="footer-section">
+			<div class="container footer-section__container">
+				<div class="footer-section__main">
+					<div class="footer-section__brand">
+						<a class="footer-section__logo" href="/" aria-label="Астейс, главная страница">
+							<img src="images/logo_light.svg" alt="Астейс" width="154" height="46">
+						</a>
+						<p class="footer-section__description">
+							Проектируем и разрабатываем цифровые продукты для бизнеса.
+						</p>
+						<p class="footer-section__details">
+							ИП Сидоров Дмитрий Александрович<br>
+							ИНН 761022307210<br>
+							ОГРНИП 325762700029501
+						</p>
+					</div>
+					<nav class="footer-section__nav" aria-labelledby="footer-nav-title">
+						<p class="footer-section__label" id="footer-nav-title">
+							Навигация
+						</p>
+						<ul class="footer-section__nav-list">
+							<li class="footer-section__nav-item">
+								<a class="footer-section__nav-link" href="/#services">
+									Услуги
+								</a>
+							</li>
+							<li class="footer-section__nav-item">
+								<a class="footer-section__nav-link" href="/#process">
+									Подход
+								</a>
+							</li>
+							<li class="footer-section__nav-item">
+								<a class="footer-section__nav-link" href="/#projects">
+									Проекты
+								</a>
+							</li>
+							<li class="footer-section__nav-item">
+								<a class="footer-section__nav-link" href="about.html">
+									О нас
+								</a>
+							</li>
+							<li class="footer-section__nav-item">
+								<a class="footer-section__nav-link" href="/#contacts">
+									Контакты
+								</a>
+							</li>
+							<li class="footer-section__nav-item">
+								<a class="footer-section__nav-link" href="blog.html">
+									Блог
+								</a>
+							</li>
+						</ul>
+					</nav>
+					<div class="footer-section__contacts">
+						<p class="footer-section__label">
+							Связаться
+						</p>
+						<ul class="footer-section__contact-list">
+							<li class="footer-section__contact-item">
+								<a class="footer-section__contact-link" href="mailto:info@asteys.ru">
+									<i class="footer-section__contact-icon fa-solid fa-envelope" aria-hidden="true"></i>
+									<span>
+										info@asteys.ru
+									</span>
+								</a>
+							</li>
+							<li class="footer-section__contact-item">
+								<a class="footer-section__contact-link" href="tel:+79806521474">
+									<i class="footer-section__contact-icon fa-solid fa-phone" aria-hidden="true"></i>
+									<span>
+										+7 (980)-652-14-74
+									</span>
+								</a>
+							</li>
+						</ul>
+						<ul class="footer-section__social-list">
+							<li class="footer-section__social-item">
+								<a class="footer-section__social-link" href="https://vk.com/asteys_studio" aria-label="Астейс во ВКонтакте">
+									<i class="fa-brands fa-vk" aria-hidden="true"></i>
+								</a>
+							</li>
+							<li class="footer-section__social-item">
+								<a class="footer-section__social-link" href="https://t.me/asteys_studio" aria-label="Астейс в Telegram">
+									<i class="fa-brands fa-telegram" aria-hidden="true"></i>
+								</a>
+							</li>
+						</ul>
+					</div>
+				</div>
+				<div class="footer-section__bottom">
+					<p class="footer-section__copyright">
+						© 2024–2026 Астейс – веб-студия цифровых решений
+					</p>
+					<ul class="footer-section__legal-list">
+						<li class="footer-section__legal-item">
+							<a class="footer-section__legal-link" href="policy.html">
+								Политика в отношении обработки персональных данных
+							</a>
+						</li>
+						<li class="footer-section__legal-item">
+							<a class="footer-section__legal-link" href="personal-data.html">
+								Согласие на обработку персональных данных
+							</a>
+						</li>
+					</ul>
+				</div>
+			</div>
 		</footer>
-		<script type="module" src="js/main-e5ce3438a2.min.js"></script>
+		<script type="module" src="js/main-4571e02afe.min.js"></script>
 	</div>
+	<dialog class="contact-modal" id="contact-modal" aria-labelledby="contact-modal-title" aria-describedby="contact-modal-description">
+		<div class="contact-modal__content">
+			<button class="contact-modal__close" type="button" data-modal-close aria-label="Закрыть окно">
+				<i class="fa-solid fa-xmark" aria-hidden="true">
+				</i>
+			</button>
+			<h2 class="contact-modal__title" id="contact-modal-title">
+				Обсудить проект
+			</h2>
+			<p class="contact-modal__description" id="contact-modal-description">
+				Опишите задачу, мы свяжемся с вами.
+			</p>
+			<form class="contact-modal__form contact-form" method="post">
+				<div class="contact-form__row">
+					<div class="contact-form__field">
+						<label class="contact-form__label" for="contact-name">
+							Имя
+						</label>
+						<input class="contact-form__input" id="contact-name" name="name" type="text" placeholder="Ваше имя" autocomplete="name" aria-describedby="contact-name-error" required>
+						<span class="contact-form__error" id="contact-name-error" hidden>
+							Введите ваше имя.
+						</span>
+					</div>
+					<div class="contact-form__field">
+						<label class="contact-form__label" for="contact-phone" >
+							Телефон
+						</label>
+						<input class="contact-form__input" id="contact-phone" name="phone" type="tel" placeholder="Введите номер телефона" autocomplete="tel" aria-describedby="contact-phone-error" data-phone-mask required pattern="\+7 \([0-9]{3}\) [0-9]{3}-[0-9]{2}-[0-9]{2}">
+						<span class="contact-form__error" id="contact-phone-error" hidden>
+							Введите номер телефона полностью.
+						</span>
+					</div>
+				</div>
+				<div class="contact-form__field">
+					<label class="contact-form__label" for="contact-subject">
+						Тема сообщения
+					</label>
+					<input class="contact-form__input" id="contact-subject" name="subject" type="text" placeholder="Тема сообщения" aria-describedby="contact-subject-error" required>
+					<span class="contact-form__error" id="contact-subject-error" hidden>
+						Укажите тему сообщения.
+					</span>
+				</div>
+				<div class="contact-form__field">
+					<label class="contact-form__label" for="contact-message">
+						Сообщение
+					</label>
+					<textarea class="contact-form__textarea" id="contact-message" name="message" rows="4" placeholder="Сообщение" aria-describedby="contact-message-error" required></textarea>
+					<span class="contact-form__error" id="contact-message-error" hidden>
+						Напишите сообщение.
+					</span>
+				</div>
+				<div class="contact-form__agreements">
+					<div class="contact-form__agreement">
+						<label class="contact-form__consent">
+							<input class="contact-form__checkbox" id="contact-consent" name="consent" type="checkbox" value="accepted" aria-describedby="contact-consent-error" required>
+							<span class="contact-form__consent-text">
+								Я даю
+								<a class="contact-form__policy-link" href="personal-data.html">
+									согласие на обработку персональных данных
+								</a>.
+							</span>
+						</label>
+						<span class="contact-form__error" id="contact-consent-error" hidden>
+							Для продолжения необходимо дать согласие.
+						</span>
+					</div>
+					<label class="contact-form__consent">
+						<input class="contact-form__checkbox" name="policy" type="checkbox" value="acknowledged">
+						<span class="contact-form__consent-text">
+							Я ознакомлен(а) с
+							<a class="contact-form__policy-link" href="policy.html">
+								Политикой в отношении обработки персональных данных
+							</a>.
+						</span>
+					</label>
+				</div>
+				<div class="contact-form__verification">
+					<label class="contact-form__antibot">
+						<input class="contact-form__antibot-checkbox" id="contact-antibot" name="anti_bot" type="checkbox" value="checked" aria-describedby="contact-antibot-error" checked>
+						<span class="contact-form__antibot-text">
+							Снимите галочку, чтобы подтвердить, что вы не робот
+						</span>
+					</label>
+					<span class="contact-form__error" id="contact-antibot-error" hidden>
+						Снимите галочку, чтобы подтвердить, что вы не робот
+					</span>
+				</div>
+				<button class="contact-form__submit button-primary" type="submit">
+					Отправить заявку
+				</button>
+			</form>
+		</div>
+	</dialog>
 </body>
 </html>

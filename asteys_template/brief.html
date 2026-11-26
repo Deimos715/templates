@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+	<!-- Meta -->
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta property="og:image" content="#">
+	<meta property="og:image:width" content="1200">
+	<meta property="og:image:height" content="630">
+	<meta property="og:type" content="#">
+	<meta property="og:title" content="#">
+	<meta property="og:description" content="#">
+	<meta property="og:url" content="#">
+	<meta property="og:site_name" content="#">
+	<meta property="og:locale" content="ru_RU">
+	<meta name="description" content="#">
+	<meta name="keywords" content="#">
+	<meta http-equiv="X-UA-Compatible" content="ie=edge">
+	<!-- Custom browsers color start -->
+	<meta name="theme-color" content="#090A1F">
+	<!-- Cannonical url -->
+	<link rel="canonical" href="#">
+	<!-- favicon -->
+	<link rel="icon" sizes="16x16" href="#">
+	<!-- Title -->
+	<title>
+		Start template
+	</title>
+	<!-- Style -->
+	<link rel="stylesheet" href="css/style-c8b7900d56.min.css">
+</head>
+<body>
+	<div class="wrapper">
+		<header class="header-section">
+			<div class="container header-section__container">
+				<a class="header-section__logo" href="/" aria-label="Астейс">
+					<img src="images/logo_light.svg" alt="Астейс">
+				</a>
+				<div class="header-section__actions">
+					<nav class="header-section__nav nav-menu" aria-label="Основная навигация">
+						<ul class="nav-menu__list">
+							<li class="nav-menu__list-item nav-menu__list-item_active">
+								<a class="nav-menu__link" href="/#services">
+									Услуги
+								</a>
+							</li>
+							<li class="nav-menu__list-item">
+								<a class="nav-menu__link" href="/#process">
+									Подход
+								</a>
+							</li>
+							<li class="nav-menu__list-item">
+								<a class="nav-menu__link" href="/#projects">
+									Проекты
+								</a>
+							</li>
+							<li class="nav-menu__list-item">
+								<a class="nav-menu__link" href="/#contacts">
+									Контакты
+								</a>
+							</li>
+							<li class="nav-menu__list-item">
+								<a class="nav-menu__link" href="about.html">
+									О нас
+								</a>
+							</li>
+							<li class="nav-menu__list-item">
+								<a class="nav-menu__link" href="blog.html">
+									Блог
+								</a>
+							</li>
+						</ul>
+					</nav>
+					<button class="header-section__button button-primary" type="button" data-modal-open="contact-modal" aria-haspopup="dialog">
+						Обсудить проект
+					</button>
+					<button class="header-section__burger" type="button" aria-label="Открыть меню" aria-expanded="false">
+						<span></span>
+						<span></span>
+						<span></span>
+					</button>
+				</div>
+			</div>
+		</header>
+		<main id="main-content">
+            <nav class="breadcrumbs" aria-label="Хлебные крошки">
+                <div class="container">
+                    <ol class="breadcrumbs__list">
+                        <li class="breadcrumbs__item">
+                            <a class="breadcrumbs__link" href="/">
+                                Главная
+                            </a>
+                        </li>
+                        <li class="breadcrumbs__item" aria-current="page">
+                            Бриф
+                        </li>
+                    </ol>
+                </div>
+            </nav>
+            <section class="brief-section" aria-labelledby="brief-title">
+                <div class="container brief-section__container">
+                    <div class="brief-section__intro">
+                        <h1 class="brief-section__title title-h1 title-h1_compact" id="brief-title">
+                            Бриф на цифровой проект
+                        </h1>
+                        <p class="brief-section__description text">
+                            Ответы помогут нам понять вашу задачу, примерно оценить объём работы и подготовить вопросы для обсуждения. Отвечайте своими словами, добавляйте ссылки и прикладывайте файлы. Вопросы, по которым пока нет решения, можно пропустить.
+                        </p>
+                    </div>
+                    <form class="brief-section__form contact-form brief-form" method="post" enctype="multipart/form-data">
+                        <section class="brief-form__group" aria-labelledby="brief-basic-title">
+                            <h2 class="brief-form__heading" id="brief-basic-title">
+                                1. Основная информация
+                            </h2>
+                            <div class="brief-form__fields">
+                                <div class="contact-form__field">
+                                    <label class="contact-form__label" for="brief-name">
+                                        Контактное лицо
+                                    </label>
+                                    <input class="contact-form__input" id="brief-name" name="name" type="text" placeholder="Введите имя и должность" autocomplete="name" aria-describedby="brief-name-error" required>
+                                    <span class="contact-form__error" id="brief-name-error" hidden>
+                                        Укажите контактное лицо.
+                                    </span>
+                                </div>
+                                <div class="contact-form__field">
+                                    <label class="contact-form__label" for="brief-phone">
+                                        Телефон
+                                    </label>
+                                    <input class="contact-form__input" id="brief-phone" name="phone" type="tel" placeholder="Введите номер телефона" autocomplete="tel" aria-describedby="brief-phone-error" data-phone-mask required pattern="\+7 \([0-9]{3}\) [0-9]{3}-[0-9]{2}-[0-9]{2}">
+                                    <span class="contact-form__error" id="brief-phone-error" hidden>
+                                        Введите номер телефона полностью.
+                                    </span>
+                                </div>
+                                <div class="contact-form__field">
+                                    <label class="contact-form__label" for="brief-website">
+                                        Сайт (при наличии)
+                                    </label>
+                                    <input class="contact-form__input" id="brief-website" name="website" type="url" placeholder="Введите адрес сайта" autocomplete="url">
+                                </div>
+                            </div>
+                        </section>
+                        <section class="brief-form__group" aria-labelledby="brief-services-title">
+                            <h2 class="brief-form__heading" id="brief-services-title">
+                                Что вам нужно?
+                            </h2>
+                            <p class="brief-form__hint text" id="brief-services-hint">
+                                Можно отметить несколько вариантов.
+                            </p>
+                            <div class="brief-form__services" role="group" aria-labelledby="brief-services-title" aria-describedby="brief-services-hint">
+                                <label class="brief-form__service contact-form__consent">
+                                    <input class="contact-form__checkbox" name="services" type="checkbox" value="sites" data-brief-service>
+                                    <span class="brief-form__service-text">
+                                        Сайты
+                                    </span>
+                                </label>
+                                <label class="brief-form__service contact-form__consent">
+                                    <input class="contact-form__checkbox" name="services" type="checkbox" value="website-markup" data-brief-service>
+                                    <span class="brief-form__service-text">
+                                        Вёрстка по макету
+                                    </span>
+                                </label>
+                                <label class="brief-form__service contact-form__consent">
+                                    <input class="contact-form__checkbox" name="services" type="checkbox" value="web-services" data-brief-service>
+                                    <span class="brief-form__service-text">
+                                        Веб-сервисы
+                                    </span>
+                                </label>
+                                <label class="brief-form__service contact-form__consent">
+                                    <input class="contact-form__checkbox" name="services" type="checkbox" value="personal-accounts" data-brief-service>
+                                    <span class="brief-form__service-text">
+                                        Личные кабинеты
+                                    </span>
+                                </label>
+                                <label class="brief-form__service contact-form__consent">
+                                    <input class="contact-form__checkbox" name="services" type="checkbox" value="ui-ux" data-brief-service>
+                                    <span class="brief-form__service-text">
+                                        UX/UI-дизайн
+                                    </span>
+                                </label>
+                                <label class="brief-form__service contact-form__consent">
+                                    <input class="contact-form__checkbox" name="services" type="checkbox" value="bots" data-brief-service>
+                                    <span class="brief-form__service-text">
+                                        Боты под ключ
+                                    </span>
+                                </label>
+                                <label class="brief-form__service contact-form__consent">
+                                    <input class="contact-form__checkbox" name="services" type="checkbox" value="integrations" data-brief-service>
+                                    <span class="brief-form__service-text">
+                                        Интеграции под ключ
+                                    </span>
+                                </label>
+                                <label class="brief-form__service contact-form__consent">
+                                    <input class="contact-form__checkbox" name="services" type="checkbox" value="support" data-brief-service>
+                                    <span class="brief-form__service-text">
+                                        Поддержка и развитие
+                                    </span>
+                                </label>
+                                <label class="brief-form__service contact-form__consent">
+                                    <input class="contact-form__checkbox" name="services" type="checkbox" value="undecided" data-brief-service>
+                                    <span class="brief-form__service-text">
+                                        Пока не определились
+                                    </span>
+                                </label>
+                            </div>
+                        </section>
+                        <section class="brief-form__group" aria-labelledby="brief-general-title">
+                            <h2 class="brief-form__heading" id="brief-general-title">
+                                Общие вопросы
+                            </h2>
+                            <div class="brief-form__questions">
+                                <div class="contact-form__field">
+                                    <label class="contact-form__label" for="brief-company">
+                                        1. Чем занимается ваша компания?
+                                    </label>
+                                    <textarea class="contact-form__textarea" id="brief-company" name="company" rows="4" placeholder="Название компании, продукты или услуги."></textarea>
+                                </div>
+                                <div class="contact-form__field">
+                                    <label class="contact-form__label" for="brief-task">
+                                        2. Что вы хотите сделать?
+                                    </label>
+                                    <textarea class="contact-form__textarea" id="brief-task" name="task" rows="4" placeholder="Коротко опишите задачу. Если уже есть сайт, сервис, бот или другой продукт, добавьте ссылку." aria-describedby="brief-task-error" required></textarea>
+                                    <span class="contact-form__error" id="brief-task-error" hidden>
+                                        Опишите, что вы хотите сделать.
+                                    </span>
+                                </div>
+                                <div class="contact-form__field">
+                                    <label class="contact-form__label" for="brief-current-process">
+                                        3. Как вы решаете эту задачу сейчас и что в этом неудобно?
+                                    </label>
+                                    <textarea class="contact-form__textarea" id="brief-current-process" name="current_process" rows="4" placeholder="Ваш ответ"></textarea>
+                                </div>
+                                <div class="contact-form__field">
+                                    <label class="contact-form__label" for="brief-audience">
+                                        4. Кто будет пользоваться результатом и какие действия эти люди должны выполнять?
+                                    </label>
+                                    <textarea class="contact-form__textarea" id="brief-audience" name="audience" rows="4" placeholder="Например: посетители, клиенты, сотрудники или партнёры. Укажите важные для них действия."></textarea>
+                                </div>
+                                <div class="contact-form__field">
+                                    <label class="contact-form__label" for="brief-priorities">
+                                        5. Что обязательно должно работать на первом этапе, а что можно отложить?
+                                    </label>
+                                    <textarea class="contact-form__textarea" id="brief-priorities" name="priorities" rows="4" placeholder="Ваш ответ"></textarea>
+                                </div>
+                                <div class="contact-form__field">
+                                    <label class="contact-form__label" for="brief-success">
+                                        6. По какому признаку вы поймёте, что задача решена?
+                                    </label>
+                                    <textarea class="contact-form__textarea" id="brief-success" name="success_criteria" rows="4" placeholder="Опишите ожидаемый результат. Цифры нужны только в том случае, если у вас уже есть ориентиры."></textarea>
+                                </div>
+                                <div class="contact-form__field">
+                                    <label class="contact-form__label" for="brief-materials">
+                                        7. Какие материалы, данные, макеты и системы у вас уже есть?
+                                    </label>
+                                    <textarea class="contact-form__textarea" id="brief-materials" name="materials" rows="4" placeholder="Можно приложить ссылки на документы, таблицы, тексты, изображения, Figma или описание используемых систем."></textarea>
+                                </div>
+                                <div class="contact-form__field">
+                                    <label class="contact-form__label" for="brief-constraints">
+                                        8. Какие ограничения или обязательные требования нужно учесть?
+                                    </label>
+                                    <textarea class="contact-form__textarea" id="brief-constraints" name="constraints" rows="4" placeholder="Например: правила работы с данными, доступы, требования вашей ИТ-команды, фирменный стиль или согласование с другими участниками."></textarea>
+                                </div>
+                                <div class="contact-form__field">
+                                    <label class="contact-form__label" for="brief-deadline">
+                                        9. К какой дате нужен результат и с чем связана эта дата?
+                                    </label>
+                                    <textarea class="contact-form__textarea" id="brief-deadline" name="deadline" rows="4" placeholder="Укажите, если срок жёсткий: например, запуск рекламы, мероприятие или внутренний план. Можно ответить: «Пока не определились»."></textarea>
+                                    <label class="contact-form__consent">
+                                        <input class="contact-form__checkbox" name="deadline_undecided" type="checkbox" value="yes" data-brief-undecided="brief-deadline">
+                                        <span class="contact-form__consent-text">
+                                            Со сроками пока не определились
+                                        </span>
+                                    </label>
+                                </div>
+                                <div class="contact-form__field">
+                                    <label class="contact-form__label" for="brief-budget">
+                                        10. Есть ли ориентир по бюджету?
+                                    </label>
+                                    <textarea class="contact-form__textarea" id="brief-budget" name="budget" rows="4" placeholder="Подойдёт примерная сумма или диапазон. Можно ответить: «Пока не определились»."></textarea>
+                                    <label class="contact-form__consent">
+                                        <input class="contact-form__checkbox" name="budget_undecided" type="checkbox" value="yes" data-brief-undecided="brief-budget">
+                                        <span class="contact-form__consent-text">
+                                            С бюджетом пока не определились
+                                        </span>
+                                    </label>
+                                </div>
+                            </div>
+                        </section>
+                        <section class="brief-form__group" aria-labelledby="brief-sites-title" data-brief-section="sites" hidden>
+                            <h2 class="brief-form__heading" id="brief-sites-title">
+                                Сайты
+                            </h2>
+                            <div class="brief-form__questions">
+                                <div class="contact-form__field">
+                                    <label class="contact-form__label" for="brief-sites-action">
+                                        Какое главное действие должен совершить посетитель сайта?
+                                    </label>
+                                    <textarea class="contact-form__textarea" id="brief-sites-action" name="sites_action" rows="4" placeholder="Например: оставить заявку, купить, записаться или найти информацию." disabled></textarea>
+                                </div>
+                                <div class="contact-form__field">
+                                    <label class="contact-form__label" for="brief-sites-content">
+                                        Какие страницы и формы вам нужны и насколько готов контент?
+                                    </label>
+                                    <textarea class="contact-form__textarea" id="brief-sites-content" name="sites_content" rows="4" placeholder="Если удобно, приложите предварительную структуру сайта. По желанию добавьте сайты конкурентов или примеры, пояснив, что в них важно для вас." disabled></textarea>
+                                </div>
+                            </div>
+                        </section>
+                        <section class="brief-form__group" aria-labelledby="brief-markup-title" data-brief-section="website-markup" hidden>
+                            <h2 class="brief-form__heading" id="brief-markup-title">
+                                Вёрстка по макету
+                            </h2>
+                            <div class="brief-form__questions">
+                                <div class="contact-form__field">
+                                    <label class="contact-form__label" for="brief-markup-design">
+                                        Есть ли готовые макеты и мобильные версии?
+                                    </label>
+                                    <textarea class="contact-form__textarea" id="brief-markup-design" name="markup_design" rows="4" placeholder="Добавьте ссылку на Figma и укажите, какие страницы и состояния нужно сверстать." disabled></textarea>
+                                </div>
+                                <div class="contact-form__field">
+                                    <label class="contact-form__label" for="brief-markup-integration">
+                                        Нужна только вёрстка или подключение к вашему проекту?
+                                    </label>
+                                    <textarea class="contact-form__textarea" id="brief-markup-integration" name="markup_integration" rows="4" placeholder="Укажите платформу или стек, нужные анимации и интерактивные элементы." disabled></textarea>
+                                </div>
+                            </div>
+                        </section>
+                        <section class="brief-form__group" aria-labelledby="brief-web-services-title" data-brief-section="web-services" hidden>
+                            <h2 class="brief-form__heading" id="brief-web-services-title">
+                                Веб-сервисы
+                            </h2>
+                            <div class="brief-form__questions">
+                                <div class="contact-form__field">
+                                    <label class="contact-form__label" for="brief-web-services-process">
+                                        Какой процесс вы хотите перенести в систему?
+                                    </label>
+                                    <textarea class="contact-form__textarea" id="brief-web-services-process" name="web_services_process" rows="4" placeholder="Опишите его начало, основные шаги и итог." disabled></textarea>
+                                </div>
+                                <div class="contact-form__field">
+                                    <label class="contact-form__label" for="brief-web-services-participants">
+                                        Кто участвует в процессе и как работа передаётся от одного участника другому?
+                                    </label>
+                                    <textarea class="contact-form__textarea" id="brief-web-services-participants" name="web_services_participants" rows="4" placeholder="Что запускает следующий шаг и кто отвечает за него?" disabled></textarea>
+                                </div>
+                            </div>
+                        </section>
+                        <section class="brief-form__group" aria-labelledby="brief-accounts-title" data-brief-section="personal-accounts" hidden>
+                            <h2 class="brief-form__heading" id="brief-accounts-title">
+                                Личные кабинеты
+                            </h2>
+                            <div class="brief-form__questions">
+                                <div class="contact-form__field">
+                                    <label class="contact-form__label" for="brief-accounts-users">
+                                        Какие группы пользователей будут входить в кабинет и что каждая из них должна видеть и делать?
+                                    </label>
+                                    <textarea class="contact-form__textarea" id="brief-accounts-users" name="accounts_users" rows="4" placeholder="Например: клиент, менеджер, партнёр или администратор." disabled></textarea>
+                                </div>
+                                <div class="contact-form__field">
+                                    <label class="contact-form__label" for="brief-accounts-access">
+                                        Как пользователь должен получать доступ в кабинет?
+                                    </label>
+                                    <textarea class="contact-form__textarea" id="brief-accounts-access" name="accounts_access" rows="4" placeholder="Самостоятельная регистрация, приглашение сотрудника, вход через существующую систему или другой способ." disabled></textarea>
+                                </div>
+                            </div>
+                        </section>
+                        <section class="brief-form__group" aria-labelledby="brief-design-title" data-brief-section="ui-ux" hidden>
+                            <h2 class="brief-form__heading" id="brief-design-title">
+                                UX/UI-дизайн
+                            </h2>
+                            <div class="brief-form__questions">
+                                <div class="contact-form__field">
+                                    <label class="contact-form__label" for="brief-design-scenarios">
+                                        Какие экраны или сценарии нужно разработать или улучшить?
+                                    </label>
+                                    <textarea class="contact-form__textarea" id="brief-design-scenarios" name="design_scenarios" rows="4" placeholder="Можно прислать ссылки и описать, что сейчас непонятно или неудобно." disabled></textarea>
+                                </div>
+                                <div class="contact-form__field">
+                                    <label class="contact-form__label" for="brief-design-materials">
+                                        Что уже есть в Figma или брендбуке и какой результат вы ожидаете от дизайнера?
+                                    </label>
+                                    <textarea class="contact-form__textarea" id="brief-design-materials" name="design_materials" rows="4" placeholder="Например: прототип, готовые макеты или набор компонентов. По желанию приложите примеры дизайна с короткими пояснениями." disabled></textarea>
+                                </div>
+                            </div>
+                        </section>
+                        <section class="brief-form__group" aria-labelledby="brief-bots-title" data-brief-section="bots" hidden>
+                            <h2 class="brief-form__heading" id="brief-bots-title">
+                                Боты под ключ
+                            </h2>
+                            <div class="brief-form__questions">
+                                <div class="contact-form__field">
+                                    <label class="contact-form__label" for="brief-bots-actions">
+                                        В каком мессенджере нужен бот и какие основные действия он должен выполнять?
+                                    </label>
+                                    <textarea class="contact-form__textarea" id="brief-bots-actions" name="bots_actions" rows="4" placeholder="Ваш ответ" disabled></textarea>
+                                </div>
+                                <div class="contact-form__field">
+                                    <label class="contact-form__label" for="brief-bots-handoff">
+                                        Когда бот должен подключать сотрудника и как передавать ему обращение?
+                                    </label>
+                                    <textarea class="contact-form__textarea" id="brief-bots-handoff" name="bots_handoff" rows="4" placeholder="Ваш ответ" disabled></textarea>
+                                </div>
+                            </div>
+                        </section>
+                        <section class="brief-form__group" aria-labelledby="brief-integrations-title" data-brief-section="integrations" hidden>
+                            <h2 class="brief-form__heading" id="brief-integrations-title">
+                                Интеграции под ключ
+                            </h2>
+                            <div class="brief-form__questions">
+                                <div class="contact-form__field">
+                                    <label class="contact-form__label" for="brief-integrations-systems">
+                                        Какие системы нужно связать и какие данные передавать между ними?
+                                    </label>
+                                    <textarea class="contact-form__textarea" id="brief-integrations-systems" name="integrations_systems" rows="4" placeholder="Ваш ответ" disabled></textarea>
+                                </div>
+                                <div class="contact-form__field">
+                                    <label class="contact-form__label" for="brief-integrations-flow">
+                                        В какую сторону и когда должны передаваться данные?
+                                    </label>
+                                    <textarea class="contact-form__textarea" id="brief-integrations-flow" name="integrations_flow" rows="4" placeholder="Например: из сайта в CRM после заявки, в обе стороны при изменении или по расписанию." disabled></textarea>
+                                </div>
+                            </div>
+                        </section>
+                        <section class="brief-form__group" aria-labelledby="brief-support-title" data-brief-section="support" hidden>
+                            <h2 class="brief-form__heading" id="brief-support-title">
+                                Поддержка и развитие
+                            </h2>
+                            <div class="brief-form__questions">
+                                <div class="contact-form__field">
+                                    <label class="contact-form__label" for="brief-support-product">
+                                        Какой продукт нужно поддерживать и какие проблемы или доработки важнее всего?
+                                    </label>
+                                    <textarea class="contact-form__textarea" id="brief-support-product" name="support_product" rows="4" placeholder="Добавьте ссылку и перечислите приоритеты." disabled></textarea>
+                                </div>
+                                <div class="contact-form__field">
+                                    <label class="contact-form__label" for="brief-support-format">
+                                        Вам нужна разовая помощь или регулярная работа над продуктом?
+                                    </label>
+                                    <textarea class="contact-form__textarea" id="brief-support-format" name="support_format" rows="4" placeholder="Ваш ответ" disabled></textarea>
+                                </div>
+                            </div>
+                        </section>
+                        <section class="brief-form__group" aria-labelledby="brief-submit-title">
+                            <h2 class="brief-form__heading" id="brief-submit-title">
+                                Материалы и отправка
+                            </h2>
+                            <div class="brief-form__attachments">
+                                <label class="brief-form__upload" for="brief-files">
+                                    <input class="brief-form__file" id="brief-files" name="attachments" type="file" accept=".pdf,.doc,.docx,.xls,.xlsx,.ppt,.pptx,.txt,.csv,.png,.jpg,.jpeg,.webp,.zip" aria-describedby="brief-files-formats brief-files-error" multiple>
+                                    <span class="brief-form__upload-icon" aria-hidden="true">
+                                        <i class="fa-solid fa-paperclip"></i>
+                                    </span>
+                                    <span>
+                                        Прикрепить файлы
+                                    </span>
+                                </label>
+                                <p class="brief-form__file-hint" id="brief-files-formats">
+                                    PDF, DOC/DOCX, XLS/XLSX, PPT/PPTX, TXT, CSV, PNG, JPG/JPEG, WEBP, ZIP
+                                </p>
+                                <p class="brief-form__file-error contact-form__error" id="brief-files-error" role="alert" hidden></p>
+                                <ul class="brief-form__file-list" aria-label="Прикреплённые файлы"></ul>
+                                <p class="brief-form__file-status" role="status"></p>
+                            </div>
+                            <div class="contact-form__agreements">
+                                <div class="contact-form__agreement">
+                                    <label class="contact-form__consent">
+                                        <input class="contact-form__checkbox" id="brief-consent" name="consent" type="checkbox" value="accepted" aria-describedby="brief-consent-error" required>
+                                        <span class="contact-form__consent-text">
+                                            Я даю
+                                            <a class="contact-form__policy-link" href="personal-data.html">
+                                                согласие на обработку персональных данных
+                                            </a>.
+                                        </span>
+                                    </label>
+                                    <span class="contact-form__error" id="brief-consent-error" hidden>
+                                        Для продолжения необходимо дать согласие.
+                                    </span>
+                                </div>
+                                <label class="contact-form__consent">
+                                    <input class="contact-form__checkbox" name="policy" type="checkbox" value="acknowledged">
+                                    <span class="contact-form__consent-text">
+                                        Я ознакомлен(а) с
+                                        <a class="contact-form__policy-link" href="policy.html">
+                                            Политикой в отношении обработки персональных данных
+                                        </a>.
+                                    </span>
+                                </label>
+                            </div>
+                            <div class="contact-form__verification">
+                                <label class="contact-form__antibot">
+                                    <input class="contact-form__antibot-checkbox" id="brief-antibot" name="anti_bot" type="checkbox" value="checked" aria-describedby="brief-antibot-error" checked>
+                                    <span class="contact-form__antibot-text">
+                                        Снимите галочку, чтобы подтвердить, что вы не робот
+                                    </span>
+                                </label>
+                                <span class="contact-form__error" id="brief-antibot-error" hidden>
+                                    Снимите галочку, чтобы подтвердить, что вы не робот
+                                </span>
+                            </div>
+                            <button class="contact-form__submit button-primary" type="submit">
+                                Отправить бриф
+                            </button>
+                        </section>
+                    </form>
+                </div>
+            </section>
+		</main>
+		<footer class="footer-section">
+			<div class="container footer-section__container">
+				<div class="footer-section__main">
+					<div class="footer-section__brand">
+						<a class="footer-section__logo" href="/" aria-label="Астейс, главная страница">
+							<img src="images/logo_light.svg" alt="Астейс" width="154" height="46">
+						</a>
+						<p class="footer-section__description">
+							Проектируем и разрабатываем цифровые продукты для бизнеса.
+						</p>
+						<p class="footer-section__details">
+							ИП Сидоров Дмитрий Александрович<br>
+							ИНН 761022307210<br>
+							ОГРНИП 325762700029501
+						</p>
+					</div>
+					<nav class="footer-section__nav" aria-labelledby="footer-nav-title">
+						<p class="footer-section__label" id="footer-nav-title">
+							Навигация
+						</p>
+						<ul class="footer-section__nav-list">
+							<li class="footer-section__nav-item">
+								<a class="footer-section__nav-link" href="/#services">
+									Услуги
+								</a>
+							</li>
+							<li class="footer-section__nav-item">
+								<a class="footer-section__nav-link" href="/#process">
+									Подход
+								</a>
+							</li>
+							<li class="footer-section__nav-item">
+								<a class="footer-section__nav-link" href="/#projects">
+									Проекты
+								</a>
+							</li>
+							<li class="footer-section__nav-item">
+								<a class="footer-section__nav-link" href="about.html">
+									О нас
+								</a>
+							</li>
+							<li class="footer-section__nav-item">
+								<a class="footer-section__nav-link" href="/#contacts">
+									Контакты
+								</a>
+							</li>
+							<li class="footer-section__nav-item">
+								<a class="footer-section__nav-link" href="blog.html">
+									Блог
+								</a>
+							</li>
+						</ul>
+					</nav>
+					<div class="footer-section__contacts">
+						<p class="footer-section__label">
+							Связаться
+						</p>
+						<ul class="footer-section__contact-list">
+							<li class="footer-section__contact-item">
+								<a class="footer-section__contact-link" href="mailto:info@asteys.ru">
+									<i class="footer-section__contact-icon fa-solid fa-envelope" aria-hidden="true"></i>
+									<span>
+										info@asteys.ru
+									</span>
+								</a>
+							</li>
+							<li class="footer-section__contact-item">
+								<a class="footer-section__contact-link" href="tel:+79806521474">
+									<i class="footer-section__contact-icon fa-solid fa-phone" aria-hidden="true"></i>
+									<span>
+										+7 (980)-652-14-74
+									</span>
+								</a>
+							</li>
+						</ul>
+						<ul class="footer-section__social-list">
+							<li class="footer-section__social-item">
+								<a class="footer-section__social-link" href="https://vk.com/asteys_studio" aria-label="Астейс во ВКонтакте">
+									<i class="fa-brands fa-vk" aria-hidden="true"></i>
+								</a>
+							</li>
+							<li class="footer-section__social-item">
+								<a class="footer-section__social-link" href="https://t.me/asteys_studio" aria-label="Астейс в Telegram">
+									<i class="fa-brands fa-telegram" aria-hidden="true"></i>
+								</a>
+							</li>
+						</ul>
+					</div>
+				</div>
+				<div class="footer-section__bottom">
+					<p class="footer-section__copyright">
+						© 2024–2026 Астейс – веб-студия цифровых решений
+					</p>
+					<ul class="footer-section__legal-list">
+						<li class="footer-section__legal-item">
+							<a class="footer-section__legal-link" href="policy.html">
+								Политика в отношении обработки персональных данных
+							</a>
+						</li>
+						<li class="footer-section__legal-item">
+							<a class="footer-section__legal-link" href="personal-data.html">
+								Согласие на обработку персональных данных
+							</a>
+						</li>
+					</ul>
+				</div>
+			</div>
+		</footer>
+	</div>
+	<dialog class="contact-modal" id="contact-modal" aria-labelledby="contact-modal-title" aria-describedby="contact-modal-description">
+		<div class="contact-modal__content">
+			<button class="contact-modal__close" type="button" data-modal-close aria-label="Закрыть окно">
+				<i class="fa-solid fa-xmark" aria-hidden="true">
+				</i>
+			</button>
+			<h2 class="contact-modal__title" id="contact-modal-title">
+				Обсудить проект
+			</h2>
+			<p class="contact-modal__description" id="contact-modal-description">
+				Опишите задачу, мы свяжемся с вами.
+			</p>
+			<form class="contact-modal__form contact-form" method="post">
+				<div class="contact-form__row">
+					<div class="contact-form__field">
+						<label class="contact-form__label" for="contact-name">
+							Имя
+						</label>
+						<input class="contact-form__input" id="contact-name" name="name" type="text" placeholder="Ваше имя" autocomplete="name" aria-describedby="contact-name-error" required>
+						<span class="contact-form__error" id="contact-name-error" hidden>
+							Введите ваше имя.
+						</span>
+					</div>
+					<div class="contact-form__field">
+						<label class="contact-form__label" for="contact-phone" >
+							Телефон
+						</label>
+						<input class="contact-form__input" id="contact-phone" name="phone" type="tel" placeholder="Введите номер телефона" autocomplete="tel" aria-describedby="contact-phone-error" data-phone-mask required pattern="\+7 \([0-9]{3}\) [0-9]{3}-[0-9]{2}-[0-9]{2}">
+						<span class="contact-form__error" id="contact-phone-error" hidden>
+							Введите номер телефона полностью.
+						</span>
+					</div>
+				</div>
+				<div class="contact-form__field">
+					<label class="contact-form__label" for="contact-subject">
+						Тема сообщения
+					</label>
+					<input class="contact-form__input" id="contact-subject" name="subject" type="text" placeholder="Тема сообщения" aria-describedby="contact-subject-error" required>
+					<span class="contact-form__error" id="contact-subject-error" hidden>
+						Укажите тему сообщения.
+					</span>
+				</div>
+				<div class="contact-form__field">
+					<label class="contact-form__label" for="contact-message">
+						Сообщение
+					</label>
+					<textarea class="contact-form__textarea" id="contact-message" name="message" rows="4" placeholder="Сообщение" aria-describedby="contact-message-error" required></textarea>
+					<span class="contact-form__error" id="contact-message-error" hidden>
+						Напишите сообщение.
+					</span>
+				</div>
+				<div class="contact-form__agreements">
+					<div class="contact-form__agreement">
+						<label class="contact-form__consent">
+							<input class="contact-form__checkbox" id="contact-consent" name="consent" type="checkbox" value="accepted" aria-describedby="contact-consent-error" required>
+							<span class="contact-form__consent-text">
+								Я даю
+								<a class="contact-form__policy-link" href="personal-data.html">
+									согласие на обработку персональных данных
+								</a>.
+							</span>
+						</label>
+						<span class="contact-form__error" id="contact-consent-error" hidden>
+							Для продолжения необходимо дать согласие.
+						</span>
+					</div>
+					<label class="contact-form__consent">
+						<input class="contact-form__checkbox" name="policy" type="checkbox" value="acknowledged">
+						<span class="contact-form__consent-text">
+							Я ознакомлен(а) с
+							<a class="contact-form__policy-link" href="policy.html">
+								Политикой в отношении обработки персональных данных
+							</a>.
+						</span>
+					</label>
+				</div>
+				<div class="contact-form__verification">
+					<label class="contact-form__antibot">
+						<input class="contact-form__antibot-checkbox" id="contact-antibot" name="anti_bot" type="checkbox" value="checked" aria-describedby="contact-antibot-error" checked>
+						<span class="contact-form__antibot-text">
+							Снимите галочку, чтобы подтвердить, что вы не робот
+						</span>
+					</label>
+					<span class="contact-form__error" id="contact-antibot-error" hidden>
+						Снимите галочку, чтобы подтвердить, что вы не робот
+					</span>
+				</div>
+				<button class="contact-form__submit button-primary" type="submit">
+					Отправить заявку
+				</button>
+			</form>
+		</div>
+	</dialog>
+	<script type="module" src="js/main-4571e02afe.min.js"></script>
+</body>
+</html>
